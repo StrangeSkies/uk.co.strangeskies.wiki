@@ -50,6 +50,13 @@ The `Properties` class, which all properties interfaces extend, is observable ov
 
 The generic `Localized` class is parameterized with the type of the property to localize. It is observable over the localized value, which is loaded and parsed each time the locale changes. It is also possible to request the value for any other locale than the current one via the interface.
 
+Method invocation arguments are interpreted according to the parser type. For String properties they are simply substituted according to the `String.format(String, Object[])` method.
+
+For the above example this would give the following results:
+
+    MyApplicationProperties props = PropertyLoader.getDefaultProperties(MyApplicationProperties.class); // a convenience method
+    System.out.println(props.welcomeMessage("John")); // Hello, John!
+
 ##Resource Resolution
 
 
