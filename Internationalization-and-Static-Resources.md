@@ -35,9 +35,7 @@ No [configuration annotations](#configuration) are present in this example, so t
 
 (Here the word `Properties` is stripped from the end of the class name. If the class name does not end with this string it will be left as is.)
 
-The `Localized` class described in more detail in the [next section](#consumers), but essentially marks the property as localizable. In this example, the company does not consider it's name to be internationalizable content and so it is a plain string.
-
-The copyright year is also not localized and so the date will be parsed only from its entry in the root locale properties file.
+The `Localized` class described in more detail in the [next section](#consumers), but essentially marks the property as localizable. In this example, the company does not consider it's name, or the copyright year, to be internationalizable content and so it is a plain string. Properties which are not localized are loaded from the root locale only.
 
 ##Consumers
 
